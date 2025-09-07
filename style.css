@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.parent {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: lightpink;
+  justify-content: center;
+  align-items: center;
+}
+
+.child {
+  display: flex;
+  height: 90%;
+  width: 80%;
+  background-color: grey;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.left {
+  height: 100%;
+  width: 30%;
+  background: url("https://wallpaper-house.com/data/out/6/wallpaper2you_112328.jpg")
+    center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.nav {
+  margin: 10px 0 10px 10px;
+  display: flex;
+  align-items: center;
+  height: 30px;
+}
+
+.arrow {
+  width: 30px;
+  color: white;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 0;
+}
+
+.arrow:hover {
+  color: #ffd700;
+}
+
+.head {
+  display: flex;
+  margin-left: 100px;
+  align-items: center;
+  gap: 15px;
+}
+
+.head a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.head a:hover,
+.head a:focus {
+  color: #ffd700;
+  outline: none;
+}
+
+.head i {
+  color: white;
+  font-size: 1.2rem;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.head i:hover,
+.head i:focus {
+  color: #1da1f2; /* Twitter blue */
+  outline: none;
+}
+
+.content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.content h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.content a.learn-more {
+  margin-top: 2.5rem;
+  text-decoration: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 15px;
+  background-color: #00000090;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.content a.learn-more:hover,
+.content a.learn-more:focus {
+  background-color: white;
+  color: black;
+  outline: none;
+}
+
+.right {
+  height: 100%;
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f8f8;
+}
+
+.upper {
+  display: flex;
+  height: 40%;
+  width: 100%;
+  background-color: lightpink;
+}
+
+.uleft,
+.uright {
+  height: 100%;
+  width: 50%;
+  overflow: hidden;
+}
+
+.uleft img,
+.uright img {
+  object-fit: contain;  /* ✅ changed from cover to contain */
+  width: 100%;
+  height: 100%;
+  display: block;
+  background-color: #000; /* optional: fills empty space with black */
+}
+
+.lower {
+  height: 60%;
+  width: 100%;
+  background-color: skyblue;
+  overflow: hidden;
+}
+
+.lower iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .child {
+    flex-direction: column;
+    width: 95%;
+    height: 95vh;
+  }
+  .left {
+    width: 100%;
+    height: 40%;
+  }
+  .right {
+    width: 100%;
+    height: 60%;
+  }
+  .upper {
+    height: 50%;
+  }
+  .lower {
+    height: 50%;
+  }
+}
